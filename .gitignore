@@ -1,0 +1,50 @@
+# === Python (back-end) ===
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.conda/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# === Node.js (front-end) ===
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# === Prisma ===
+prisma/dev.db
+prisma/dev.db-journal
+
+# === Environment ===
+.env
+.env.local
+.env.*.local
+
+# === IDE ===
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# === Output / Data ===
+output/
+.data/
+
+# === Docker ===
+qdrant_storage/
+
+# === Logs ===
+*.log
+logs/
